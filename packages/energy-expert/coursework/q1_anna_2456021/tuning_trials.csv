@@ -1,0 +1,4 @@
+trial,inner_mae,finite,selected
+0,0.2238749544227492,True,False
+1,inf,False,False
+2,0.21366987683227465,True,True

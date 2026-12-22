@@ -1,0 +1,10 @@
+{
+  "upstream_files_unchanged": true,
+  "test_metrics_independently_recomputed": true,
+  "seasonal_naive_equals_previous_day": true,
+  "test_windows_per_model": 32,
+  "test_predictions_per_model": 3072,
+  "validation_rank_1": "AutoRidge",
+  "plotted_origin": "2019-05-13 17:30:00",
+  "elapsed_seconds": 69.57540050009266
+}

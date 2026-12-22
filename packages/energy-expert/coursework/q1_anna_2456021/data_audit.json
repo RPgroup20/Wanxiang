@@ -1,0 +1,56 @@
+{
+  "raw_rows": 28896,
+  "duplicate_timestamps": 1,
+  "raw_start": "2018-08-15 16:00:00",
+  "raw_end": "2019-06-13 15:45:00",
+  "gaps": [
+    {
+      "after_gap": "2018-12-05 16:00:00",
+      "missing_points": 96
+    },
+    {
+      "after_gap": "2018-12-31 01:30:00",
+      "missing_points": 1
+    }
+  ],
+  "clean_rows": 15802,
+  "clean_start": "2018-12-31 01:30:00",
+  "clean_end": "2019-06-13 15:45:00",
+  "missing_values_clean": 0,
+  "columns": [
+    "date_time",
+    "nwp_globalirrad",
+    "nwp_directirrad",
+    "nwp_temperature",
+    "nwp_humidity",
+    "nwp_windspeed",
+    "nwp_winddirection",
+    "nwp_pressure",
+    "lmd_totalirrad",
+    "lmd_diffuseirrad",
+    "lmd_temperature",
+    "lmd_pressure",
+    "lmd_winddirection",
+    "lmd_windspeed",
+    "power"
+  ],
+  "intervals": {
+    "train": {
+      "points": 9481,
+      "start": "2018-12-31 01:30:00",
+      "end": "2019-04-08 19:30:00"
+    },
+    "validation": {
+      "points": 3160,
+      "start": "2019-04-08 19:45:00",
+      "end": "2019-05-11 17:30:00"
+    },
+    "test": {
+      "points": 3161,
+      "start": "2019-05-11 17:45:00",
+      "end": "2019-06-13 15:45:00"
+    }
+  },
+  "power_unit": "Not specified by upstream dataset documentation; original CSV scale retained",
+  "station_capacity": null
+}
