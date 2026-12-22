@@ -1,0 +1,2 @@
+# Complete pinned dependency closure used for the actual CPU reproduction.
+-r requirements-lock.txt
